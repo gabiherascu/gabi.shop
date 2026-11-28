@@ -62,8 +62,11 @@ main {
 }
 .nav-links a:hover {
     color: #ffcc00;
-    transition: color 0.3s;
+    transition: color 0.2s;
 }
-
+.cart:hover {    
+    transition: translateY(-2px);
+    box-shadow: 0 4px 20px rgb(255, 255, 255);
+}
 
 
