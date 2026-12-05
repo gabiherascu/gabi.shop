@@ -93,4 +93,5 @@ main {
     height: 42px;
     border-radius: 10px;
     cursor: pointer;    
+    display: none;
 }
