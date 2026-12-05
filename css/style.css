@@ -84,3 +84,8 @@ main {
     width: 100%;
     transition: width 0.25s;
 }    
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+    }
+}
