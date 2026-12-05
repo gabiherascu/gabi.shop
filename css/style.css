@@ -61,7 +61,7 @@ main {
     font-weight: 600;
 }
 .nav-links a:hover {
-    color: #ffcc00;
+    color: #a56a96;
     transition: color 0.2s;
 }
 .cart:hover {    
