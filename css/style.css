@@ -105,3 +105,11 @@ main {
 .logo {
     margin-right: auto;
 }
+@media (max-width: 768px) {
+    .menu-btn {
+        display: block;
+    }
+    .nav-links {
+    display: none;
+}
+}
