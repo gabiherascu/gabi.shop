@@ -110,6 +110,31 @@ main {
         display: block;
     }
     .nav-links {
-    display: none;
+    display: none;}
+
+        .nav-inner{
+        gap: 12px;}
+
+    .logo {
+        margin-right: auto;
+    }
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        gap: 0;
+        background: rgba(74, 74, 128, 0.98);
+        border-bottom: 1px solid rgb(255, 255, 255);}
+
+    .nav-links a {
+        padding: 10px 20px;
+        border-bottom: 1px solid rgb(255, 255, 255, 0.06);}
+
+    .nav-links a::after {
+        display: none; 
+    }
 }
-}
+
